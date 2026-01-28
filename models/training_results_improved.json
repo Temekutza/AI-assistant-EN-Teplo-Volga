@@ -1,0 +1,11 @@
+{
+  "xgboost_24h": {
+    "precision": 0.0203,
+    "recall": 0.7014,
+    "f1": 0.0394,
+    "roc_auc": 0.4647,
+    "ewr": 0.7014,
+    "far": 0.6804,
+    "optimal_threshold": 0.1234
+  }
+}

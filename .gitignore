@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv_lib/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+.env.local
+
+# Models and data
+models/*.pth
+models/*.pkl
+data/processed/*.npy
+data/processed/*.csv
+*.log
+training_log.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+tns_monthly_summary.csv
+tns_yearly_summary.csv
+
+# Large data files (Excel)
+Data/**/*.xlsx
+Data/**/*.xlsm
+Data/**/*.xls
+
+# Processed data
+data/accident_prediction/*.json
+data/accident_prediction/*.npy
